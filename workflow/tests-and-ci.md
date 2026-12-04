@@ -5,7 +5,7 @@
 ## What
 
 - A **test** is a few lines of code that use your app and check one thing is true. "The home page loads." "Selling everything closes the trade."
-- **CI** (continuous integration) is GitHub running every test by itself, on a clean computer, every time someone opens a pull request or pushes to `main`. The recipe lives in each repo at `.github/workflows/ci.yml`.
+- **CI** (continuous integration) is GitHub running every test by itself, on a clean computer, every time someone opens a pull request or pushes to `main`. The recipe lives in each repo at `.github/workflows/ci.yml`. In GitHub's **Actions** tab it's called **Test, build & ship to UAT**, and its **Run workflow** button rebuilds UAT by hand if a merge didn't start a run.
 - The pull request shows the result: a green tick or a red cross. **Red means don't merge.**
 
 ## Why
