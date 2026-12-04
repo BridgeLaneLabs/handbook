@@ -36,6 +36,10 @@ Tags: `new`, `needs-info`, `accepted`, `not-now`, `shipped`. Accepted stories be
 
 When most of its people only care about that lane, it needs its own rules, or it's known on its own. Until then, one busy server beats several quiet ones.
 
+## Helping run the Discord
+
+Want to pitch in? See [Help run the Discord](help-run-discord.md). No technical skills needed.
+
 ## Open questions
 
 - [ ] What are the server rules, in five lines or fewer?
