@@ -6,7 +6,7 @@
 
 1. **Need heard:** someone asks in a lane's help or ideas forum on Discord.
 2. **Story shaped:** it's posted in `#story-inbox` using the [story template](../community/README.md#user-stories), discussed, and accepted or parked.
-3. **Built:** an accepted story becomes a GitHub issue; work happens on a branch and a pull request. CI must be green.
+3. **Built:** an accepted story becomes a GitHub issue; work happens on a branch and a pull request. CI must be green ([what CI checks and why](tests-and-ci.md)).
 4. **UAT:** the change runs on the test server at `uat-<project>.bridgelanelabs.com`; the customer or requester tries it and approves.
 5. **Production:** the exact approved build is promoted. Nothing is rebuilt for production.
 6. **Told:** the person who asked hears it's live, in the same thread.
