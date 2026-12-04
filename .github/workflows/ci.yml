@@ -1,0 +1,24 @@
+# CI: automatic checks on every pull request and every push to main.
+# Red = don't merge. For the handbook, that means: no broken links between pages.
+# Run the same check yourself: python scripts/check_links.py
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check links between pages
+        run: python scripts/check_links.py
