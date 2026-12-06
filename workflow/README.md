@@ -1,6 +1,13 @@
 # Workflow: from need to shipped
 
-**State: working draft.** This is how every Bridge Lane Labs project ships today. The full technical version lives in each repo as `docs/WORKFLOW.md` (master copy: the project template).
+**State: working draft.** This is how every Bridge Lane Labs project ships today, in plain words.
+
+The pages behind it (each one is the single master copy; repos link here instead of keeping their own):
+
+- [How a project ships, the technical version](shipping.md): stages, servers, addresses, deploys, Cloudflare. Each repo's `docs/WORKFLOW.md` points here.
+- [Starting a project](starting-a-project.md): what "started" means, the start checklist, and the baseline check.
+- [Local ports and addresses](ports.md): `127.0.0.1` ports, the opt-in dev proxy name, and the port list.
+- [Tests and CI](tests-and-ci.md): what CI checks and why.
 
 ## The loop
 

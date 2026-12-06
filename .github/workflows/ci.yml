@@ -1,6 +1,7 @@
 # CI: automatic checks on every pull request and every push to main.
-# Red = don't merge. For the handbook, that means: no broken links between pages.
-# Run the same check yourself: python scripts/check_links.py
+# Red = don't merge. For the handbook, that means: no broken links between pages,
+# and no port or repo listed twice in workflow/ports.md.
+# Run the same checks yourself: python scripts/check_links.py && python scripts/check_ports.py
 name: CI
 
 on:
@@ -22,3 +23,5 @@ jobs:
           python-version: "3.12"
       - name: Check links between pages
         run: python scripts/check_links.py
+      - name: Check the port list
+        run: python scripts/check_ports.py
