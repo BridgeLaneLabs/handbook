@@ -2,6 +2,8 @@
 
 **State: seed.** What we use and why. Add a tool by explaining the job it does and what it replaced.
 
+**New here?** Start with the [getting-started guides](getting-started/README.md): Discord, VS Code, GitHub and Docker, about 10 to 30 minutes each.
+
 | Job | Tool | Why | Cost |
 |---|---|---|---|
 | Code and reviews | GitHub (BridgeLaneLabs org) | Pull requests, CI, container registry in one place | Free for public repos |
