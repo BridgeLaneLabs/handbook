@@ -28,14 +28,14 @@ A shared GitHub check, kept once in [`BridgeLaneLabs/.github`](https://github.co
 - `compose.yaml` publishes a port that isn't on `127.0.0.1`,
 - the `127.0.0.1` port in `compose.yaml` isn't the one [the port list](ports.md) gives this repo,
 - `README.md` has no `## Status` section,
-- there's no `AGENTS.md` (the shared instructions file most AI tools read),
+- there's no `AGENTS.md` (the one rules file every AI tool reads),
 - `docs/WORKFLOW.md` is a full copy instead of a pointer to [the master](shipping.md).
 
 The template itself is the only repo allowed to keep the template words; it tells the check so.
 
 ## Which AI starts a project?
 
-Either. Claude and Gemini both work, and we don't standardize on one. The checklist and the baseline check are the referee: they judge the repo, not who wrote it. Every repo carries one set of instructions for all of them: `CLAUDE.md` is the master; `AGENTS.md` (read by Copilot, Codex, Cursor and others) and `GEMINI.md` are short pointers to it. They all say: **trust the code over the docs, and keep README's Status true.**
+Either. Claude and Gemini both work, and we don't standardize on one. The checklist and the baseline check are the referee: they judge the repo, not who wrote it. Every repo carries one set of instructions for all of them: **`AGENTS.md` is the master** (Copilot, Codex, Cursor and others read it directly). `CLAUDE.md` and `GEMINI.md` are two-line files that import it with `@AGENTS.md`, plus anything only that tool needs. They all say: **trust the code over the docs, and keep README's Status true.**
 
 ## Open questions
 
