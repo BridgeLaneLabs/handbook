@@ -35,7 +35,7 @@ The template itself is the only repo allowed to keep the template words; it tell
 
 ## Which AI starts a project?
 
-Either. Claude and Gemini both work, and we don't standardize on one. The checklist and the baseline check are the referee: they judge the repo, not who wrote it. Every repo carries one set of instructions for all of them: `CLAUDE.md` is the master; `AGENTS.md` (read by Copilot, Codex, Cursor and others) and `GEMINI.md` are short pointers to it. Both say: **trust the code over the docs, and keep README's Status true.**
+Either. Claude and Gemini both work, and we don't standardize on one. The checklist and the baseline check are the referee: they judge the repo, not who wrote it. Every repo carries one set of instructions for all of them: `CLAUDE.md` is the master; `AGENTS.md` (read by Copilot, Codex, Cursor and others) and `GEMINI.md` are short pointers to it. They all say: **trust the code over the docs, and keep README's Status true.**
 
 ## Open questions
 
