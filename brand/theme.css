@@ -1,0 +1,55 @@
+/* Bridge Lane Labs green screen theme. See brand/README.md in the handbook. */
+@import url("https://fonts.googleapis.com/css2?family=VT323&family=IBM+Plex+Mono:wght@400;500;600;700&display=swap");
+
+:root {
+  color-scheme: dark;
+  --bll-screen: #020803;
+  --bll-panel: #061a0c;
+  --bll-line: #12401f;
+  --bll-phosphor: #39ff6a;
+  --bll-text: #c9ffd6;
+  --bll-dim: #6fbf88;
+  --bll-glow: 0 0 12px rgba(57, 255, 106, 0.5);
+  --bll-font-title: VT323, "IBM Plex Mono", Consolas, monospace;
+  --bll-font-body: "IBM Plex Mono", Consolas, monospace;
+}
+
+body {
+  background-color: var(--bll-screen);
+  background-image: repeating-linear-gradient(0deg, rgba(0, 0, 0, 0.22) 0 2px, transparent 0 4px);
+  color: var(--bll-text);
+  font-family: var(--bll-font-body);
+}
+
+h1, h2, h3 {
+  font-family: var(--bll-font-title);
+  font-weight: 400;
+  color: var(--bll-phosphor);
+  text-shadow: var(--bll-glow);
+  letter-spacing: 0.02em;
+}
+
+a { color: var(--bll-phosphor); }
+
+.bll-panel { background: var(--bll-panel); border: 1px solid var(--bll-line); }
+
+.bll-button, button.bll {
+  background: var(--bll-phosphor);
+  color: var(--bll-screen);
+  border: 0;
+  font: 600 1rem var(--bll-font-body);
+  padding: 0.6em 1.1em;
+  min-height: 44px;
+  cursor: pointer;
+}
+
+.bll-cursor::after {
+  content: "\2588";
+  margin-left: 0.1em;
+  animation: bll-blink 1s steps(1) infinite;
+}
+@keyframes bll-blink { 50% { opacity: 0; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .bll-cursor::after { animation: none; }
+}
