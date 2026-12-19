@@ -4,7 +4,7 @@
 
 Bridge Lane Labs looks like an old-school green screen terminal: dark background, glowing phosphor-green text, a typewriter font, faint scanlines. Lots of AI-made sites land on black and gold, and we want to look like ourselves instead.
 
-Every Bridge Lane Labs project with a screen uses this look: websites, apps, bots, dashboards and video graphics. Two projects keep their own look: Protected Profits Targets, and Dent Lines (Deke: "too much matrix" for it).
+Every Bridge Lane Labs project with a screen uses this look: websites, apps, bots, dashboards and video graphics. Two projects keep their own look: Protected Profits Targets, and Dent Lines, which shares Gulf racing colours (powder blue and orange) with DARR Dent Repair.
 
 ## Colours
 
@@ -31,7 +31,7 @@ Both are free on Google Fonts.
 - **Glow:** headings get `text-shadow: 0 0 12px rgba(57,255,106,.5)`.
 - **Scanlines:** a faint repeating stripe over the page (see `theme.css`).
 - **Cursor:** a blinking block `█` after a prompt or a title being typed.
-- **Matrix rain:** only on full-screen video cards (intro, starting soon, end card), never behind text people need to read.
+- **No matrix rain.** Deke wants plain green screen, not a Matrix tribute. Keep effects to glow, scanlines and the cursor.
 - **The lane line:** the dashed line from the Bridge Lane name stays, drawn in phosphor green.
 
 ## Using it in a project
