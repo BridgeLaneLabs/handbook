@@ -6,6 +6,22 @@ Bridge Lane Labs looks like an old-school green screen terminal: dark background
 
 Every Bridge Lane Labs project with a screen uses this look: websites, apps, bots, dashboards and video graphics. Two projects keep their own look: Protected Profits Targets, and Dent Lines, which shares Gulf racing colours (powder blue and orange) with Darr Dent Repair.
 
+## Logo and icon
+
+*Decided by Deke on 2026-12-19: this is the logo and icon for everything in the Bridge Lane Labs universe.*
+
+The logo is a phosphor-green drawing of Richard "Zuppy" Zupsic's night photo of the Fort Duquesne Bridge and downtown Pittsburgh, with the moon as a star, on the Screen colour. It's the last frame of our video intro.
+
+| File | Use it for |
+|---|---|
+| [`logo/bll-logo-green.svg`](logo/bll-logo-green.svg) | The master. Use it anywhere that takes SVG |
+| [`logo/bll-logo-1920x1080.png`](logo/bll-logo-1920x1080.png) | Video end cards, thumbnails, slides |
+| [`logo/bll-icon-1024.png`](logo/bll-icon-1024.png) | Profile pictures: YouTube, Discord server, GitHub org, social accounts |
+| [`logo/bll-icon-512.png`](logo/bll-icon-512.png) | App icons, favicons (scale down from here), video watermark |
+| [`logo/youtube-banner-2560x1440.png`](logo/youtube-banner-2560x1440.png) | YouTube channel banner |
+
+Keep it green on the dark Screen colour. Don't recolour it gold, put it on white, or stretch it. Dent Lines and Protected Profits Targets keep their own logos.
+
 ## Colours
 
 | Name | Hex | Use it for |
