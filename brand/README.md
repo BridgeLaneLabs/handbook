@@ -4,7 +4,7 @@
 
 Bridge Lane Labs looks like an old-school green screen terminal: dark background, glowing phosphor-green text, a typewriter font, faint scanlines. Lots of AI-made sites land on black and gold, and we want to look like ourselves instead.
 
-Every Bridge Lane Labs project with a screen uses this look: websites, apps, bots, dashboards and video graphics. Two projects keep their own look: Protected Profits Targets, and Dent Lines, which shares Gulf racing colours (powder blue and orange) with DARR Dent Repair.
+Every Bridge Lane Labs project with a screen uses this look: websites, apps, bots, dashboards and video graphics. Two projects keep their own look: Protected Profits Targets, and Dent Lines, which shares Gulf racing colours (powder blue and orange) with Darr Dent Repair.
 
 ## Colours
 
