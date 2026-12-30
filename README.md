@@ -8,6 +8,7 @@ How we build, ship and run things, written in the open. Every page here started 
 | [Workflow](workflow/README.md) | How a need becomes a shipped feature | Working draft |
 | [Tools](tools/README.md) | What we use, and why | Seed |
 | [Community](community/README.md) | How the Discord works, roles, user stories | Seed |
+| [The look](brand/README.md) | Our green screen colours, fonts and theme file | Working draft |
 | [Operations](operations/README.md) | Running the business, and turning practices into services | Seed |
 
 **Seed** = a starting point with open questions. **Working draft** = we use it daily; improvements welcome. **Settled** = changes go through a discussion first.
