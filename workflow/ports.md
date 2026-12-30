@@ -39,6 +39,7 @@ The cost is keeping a port list. The [baseline check](starting-a-project.md#the-
 | 8107 | bll-video-wrapper | |
 | 8108 | local-lanes | |
 | 8109 | meter-reader | Private, local-only tool. Opt-in proxy name: meter-reader.bridgelanelabs.localhost |
+| 8110 | windows-demo | Browser view of a Windows 11 PC running in Docker |
 | 8199 | project-template | Placeholder only. `init.ps1` replaces it; the baseline check fails if it's left in. |
 
 Run `python scripts/check_ports.py` to check the table (no port or repo twice). CI runs it on every pull request.
