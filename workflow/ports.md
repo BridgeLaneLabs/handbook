@@ -43,6 +43,16 @@ The cost is keeping a port list. The [baseline check](starting-a-project.md#the-
 
 Run `python scripts/check_ports.py` to check the table (no port or repo twice). CI runs it on every pull request.
 
+### Three checks keep it honest
+
+| Check | Where it runs | Catches |
+|---|---|---|
+| **Baseline check** | Every pull request in a repo that calls it | This repo's `compose.yaml` doesn't use its listed port, or any of its compose files publishes a port the list gives to another repo |
+| **Port audit** | Every day in [`BridgeLaneLabs/.github`](https://github.com/BridgeLaneLabs/.github), across **all** org repos and their open pull request branches | Clashes in repos that don't call the baseline check yet, unlisted ports, the 8199 placeholder left in |
+| **Live check** | Your PC, before `docker compose up`: `python D:\dev\.github\scripts\baseline_check.py --live` | The port is already in use by a container from another project right now |
+
+The dev proxy can't fix a clash: it routes by name, but each project's `127.0.0.1` port is still a real port on your PC, so two projects on one port can't both start. The list is what keeps them apart.
+
 ## Open questions
 
 - [ ] Should databases and other side containers get their own registered ports, or stay unpublished unless needed?
