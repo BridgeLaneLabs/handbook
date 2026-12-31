@@ -48,11 +48,38 @@ Both are free on Google Fonts.
 - **Scanlines:** a faint repeating stripe over the page (see `theme.css`).
 - **Cursor:** a blinking block `█` after a prompt or a title being typed.
 - **No matrix rain.** Deke wants plain green screen, not a Matrix tribute. Keep effects to glow, scanlines and the cursor.
-- **The lane line:** the dashed line from the Bridge Lane name stays, drawn in phosphor green.
+- **The lane line:** the dashed line from the Bridge Lane name stays, drawn in phosphor green. Use it between rows or sections (`.bll-lane-line`).
+- **Square corners.** Terminals don't have rounded ones.
+
+## What every site has in common
+
+A visitor who goes from one of our sites to another should see the same parts in the same places. The class names are in `theme.css`.
+
+| Part | What it is | Class |
+|---|---|---|
+| Top | A home page opens with the green logo. An inner page or an app has a top bar: small logo and the name on the left, page links on the right | `.bll-top`, `.bll-brand` |
+| Header photo | Optional. Any photo is tinted green and fades into the screen colour. Zuppy's bridge photo is the default, with his credit in the footer | `.bll-photo` |
+| Page width | 860px for reading, 1100px for wide pages, 24px at the sides on a phone | `.bll-wrap`, `.bll-wrap.wide` |
+| Boxes | Panel colour with a Line border | `.bll-panel` |
+| Buttons | One solid phosphor button for the main action, outlined ones for the rest | `.bll-button`, `.bll-button.ghost` |
+| Form fields | Screen colour inside, Dim border | `.bll-input` |
+| Status words | A small outlined label such as "Coming soon"; solid when it's on or live | `.bll-tag`, `.bll-tag.on` |
+| Warnings | Inverse block, blinks three times, then holds | `.bll-warn` |
+| Test-version strip | Across the top: bright on UAT, dark green on your own computer, never on the live site | `.bll-env`, `.bll-env.local` |
+| Footer | © year, name and Pittsburgh, PA; links to Discord, GitHub and derek@bridgelanelabs.com; photo credit if there's a photo | `.bll-foot` |
+| Browser tab icon | The green icon, scaled down from `logo/bll-icon-512.png` | |
+
+**What a site can make its own:** its words, its layout below the header, and one drawing or joke that belongs to it (the bus, the penny, the bowling pins), drawn in greens. Colours and fonts stay the same.
+
+**Exceptions:** Dent Lines, Darr Dent Repair and Protected Profits Targets keep their own colours, logo and fonts everywhere, including on pages we host for them. On the bridgelanelabs.com lane list, Dent Lines shows a powder blue name and a blue and orange stripe on the same dark road.
+
+[bridgelanelabs-web](https://github.com/BridgeLaneLabs/bridgelanelabs-web) is the working example.
 
 ## Using it in a project
 
-Copy [`theme.css`](theme.css) into the project and load it before the project's own styles. It sets the colours as CSS variables, the fonts, and the scanlines, so a page picks up the look with almost no other changes.
+1. Copy [`theme.css`](theme.css) into the project as `bll-theme.css` and load it before the project's own styles.
+2. Use the parts above, and keep the project's own CSS to what only that project has.
+3. **Never edit a copy.** This file is the master. Change it here, then copy it out to the projects.
 
 Keep it readable. Body text is never pure phosphor on a long page (it tires the eyes), and every page still needs to pass a contrast check.
 
