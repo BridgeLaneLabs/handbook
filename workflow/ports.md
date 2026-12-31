@@ -34,7 +34,7 @@ The cost is keeping a port list. The [baseline check](starting-a-project.md#the-
 | 8102 | dentlines | |
 | 8103 | rantface | Reserved |
 | 8104 | diyreal | |
-| 8105 | tradetracker | |
+| 8105 | tradetracker | Retired 2026-12-31 |
 | 8106 | idea2git | Health check only; the bot needs no page |
 | 8107 | bll-video-wrapper | |
 | 8108 | local-lanes | |

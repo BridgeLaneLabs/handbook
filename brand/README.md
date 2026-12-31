@@ -58,7 +58,7 @@ A visitor who goes from one of our sites to another should see the same parts in
 | Part | What it is | Class |
 |---|---|---|
 | Top | A home page opens with the green logo. An inner page or an app has a top bar: the icon and the name on the left (the full logo is unreadable that small), page links on the right | `.bll-top`, `.bll-brand` |
-| Header photo | Optional. Any photo is tinted green and fades into the screen colour. Zuppy's bridge photo is the default, with his credit in the footer | `.bll-photo` |
+| Header photo | Optional. Photos keep their own colours (Deke, 2026-12-31: tinting them was "too much green screen"); only the bottom fades into the screen colour. Zuppy's bridge photo is the default, with his credit in the footer | `.bll-photo` |
 | Page width | 860px for reading, 1100px for wide pages, 24px at the sides on a phone | `.bll-wrap`, `.bll-wrap.wide` |
 | Boxes | Panel colour with a Line border | `.bll-panel` |
 | Buttons | One solid phosphor button for the main action, outlined ones for the rest | `.bll-button`, `.bll-button.ghost` |
