@@ -71,7 +71,9 @@ A visitor who goes from one of our sites to another should see the same parts in
 
 **What a site can make its own:** its words, its layout below the header, and one drawing or joke that belongs to it (the bus, the penny, the bowling pins), drawn in greens. Colours and fonts stay the same.
 
-**Exceptions:** Dent Lines, Darr Dent Repair and Protected Profits Targets keep their own colours, logo and fonts everywhere, including on pages we host for them. On the bridgelanelabs.com lane list, Dent Lines shows a powder blue name and a blue and orange stripe on the same dark road.
+**Exceptions:** Dent Lines, Darr Dent Repair and Protected Profits Targets keep their own colours, logo and fonts everywhere, including on pages we host for them.
+
+**The lanes on the bridgelanelabs.com home page** keep their original colours and lettering (Deke, 2027-01-02). Everything around them is green, and the photo stays black and white.
 
 [bridgelanelabs-web](https://github.com/BridgeLaneLabs/bridgelanelabs-web) is the working example.
 
